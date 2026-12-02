@@ -1,4 +1,12 @@
 
+<p align="center">
+  <img
+    src="./banner.png"
+    alt="Yogesh Manoharan — Exploring intelligence. Creating possibilities."
+    width="100%"
+  >
+</p>
+
 <!--
 YOGESH MANOHARAN
 Official GitHub Profile README
